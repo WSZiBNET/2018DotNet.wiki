@@ -8,6 +8,8 @@ public class Model{
 
    //Klucz główny (może być wiele oznaczonych tak pól - wtedy jest złożony klucz 
    [Key]
+   // Autoinkrementujący się 
+   [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
    public int Indeks{ get; set; }
    //Pole Wymagane
    [Required]
@@ -24,6 +26,9 @@ public class Model{
    // Timestamp - może być tylko jeden w danej tabeli!!
    [Timestamp]
    public byte[] TStamp { get; set; }
+
+   //Chcemy konkretny typ w bazie i konkretnie nazywające się kolumny?
+   [Column("NickName"), Order = 3, TypeName="Varchar(20)"]
 
    //Nie będzie go w bazie danych
    [NotMapped]
