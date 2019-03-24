@@ -11,6 +11,7 @@ public class Model{
    // Autoinkrementujący się 
    [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
    public int Indeks{ get; set; }
+
    //Pole Wymagane
    [Required]
    public string LastName { get; set; }
