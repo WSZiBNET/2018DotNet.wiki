@@ -4,8 +4,8 @@ Wszystkie adnotacje i ich opis znajdziecie [tutaj](http://www.entityframeworktut
 O tych adnotacjach wspominaliśmy na zajęciach:
 
 ```c#
-public class Model{
-
+public class Model
+{
    //Klucz główny (może być wiele oznaczonych tak pól - wtedy jest złożony klucz 
    [Key]
    // Autoinkrementujący się 
